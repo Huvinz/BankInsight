@@ -19,6 +19,9 @@ app = Dash(
 
 )
 
+# Exposed so a production server (gunicorn) can run this app
+server = app.server
+
 # Register Callbacks
 register_dashboard_callbacks(app)
 register_report_callbacks(app)
